@@ -1,0 +1,19 @@
+package.json
+  s_6b4c4e6bf8f1d9::t_5ea156aa612ee5 27-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2834827a87e9ebc4a2e93c8886706757ec234bd7",
+  "prompts": {},
+  "sessions": {
+    "s_6b4c4e6bf8f1d9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54bb90ea-4dad-4c31-9989-aa492d2912d8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Melvin Rinkleff <melvin.rinkleff@gmx.de>"
+    }
+  }
+}
